@@ -3,3 +3,6 @@ Level 1 will serve as the games tutorial and be made in a way that helps the pla
 
 
 ![IMG_2584](https://github.com/sramirez124/Bad-Trip/assets/19619063/82bf2e37-40c4-4480-8d42-01995d7dfad2)
+
+***
+
